@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SweetHome | Premium Real Estate</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">SweetHome</div>
+        
+        <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+        <label for="nav-toggle" class="menu-label">&#9776;</label>
+
+        <nav class="nav-links">
+            <a href="#properties">Properties</a>
+            <a href="#agents">Agents</a>
+            <a href="#why">Services</a>
+            <a href="#blog">News</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Where your next chapter begins</h1>
+            <p>Discover the best properties for sale and rent</p>
+            <a href="#properties" class="btn-cta">Explore Listings</a>
+        </div>
+    </section>
+
+    <div class="search-container">
+        <form class="search-bar" autocomplete="off">
+            <input type="text" placeholder="Location">
+            <select>
+                 <option>Price</option>
+            <option>Under $500k</option>
+            <option>$500k - $1M</option>
+            <option>$1M - $2M</option>
+            <option>$2M+</option>
+        </select>
+        <select>
+            <option>Bedrooms</option>
+            <option>1+</option>
+            <option>2+</option>
+            <option>3+</option>
+            <option>4+</option>
+        </select>
+        <select>
+            <option>Type</option>
+            <option>House</option>
+            <option>Apartment</option>
+            <option>Townhouse</option>
+            <option>Villa</option>
+        </select>
+            <button type="submit">Find Home</button>
+        </form>
+    </div>
+
+    <section class="section" id="properties">
+        <div class="section-title">Latest Properties</div>
+        <div class="property-grid">
+            <div class="property-card">
+                <div class="card-img-wrapper">
+                    <img src="images/modern.jpg" alt="Modern House">
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">$950,000</div>
+                    <div class="property-title">Modern Family House</div>
+                    <div class="property-features">
+                        <span>4 Beds</span>
+                        <span>3 Baths</span>
+                        <span>3,500 sqft</span>
+                    </div>
+                    <div class="location">Los Angeles, CA</div>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="card-img-wrapper">
+                    <img src="images/villa.jpg" alt="Luxury Villa">
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">$1,200,000</div>
+                    <div class="property-title">Luxury Villa</div>
+                    <div class="property-features">
+                        <span>6 Beds</span>
+                        <span>6 Baths</span>
+                        <span>6,000 sqft</span>
+                    </div>
+                    <div class="location">Miami, FL</div>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <div class="card-img-wrapper">
+                    <img src="images/cozy.jpg" alt="Townhouse">
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">$650,000</div>
+                    <div class="property-title">Cozy Townhouse</div>
+                    <div class="property-features">
+                        <span>3 Beds</span>
+                        <span>3 Baths</span>
+                        <span>2,200 sqft</span>
+                    </div>
+                    <div class="location">Seattle, WA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-title">Property Detail</div>
+        <div class="property-detail">
+            <div class="property-detail-img">
+                <img src="images/villa.jpg" alt="Detail View">
+            </div>
+            <div class="property-detail-info">
+                <h2>Luxury Villa in Miami</h2>
+                <p>Experience the ultimate in luxury living with this stunning villa featuring 5 bedrooms, 4 bathrooms, a private pool, and breathtaking ocean views. Located in the heart of Miami, close to top schools and amenities.</p>
+                <div class="property-features" style="border:none; padding:0; margin-bottom: 2rem;">
+                    <span style="color:var(--primary); font-weight:bold;">5 Beds</span>
+                    <span style="color:var(--primary); font-weight:bold;">6 Baths</span>
+                    <span style="color:var(--primary); font-weight:bold;">g,000 sqft</span>
+                </div>
+                <div class="property-price">$1,200,000</div>
+                <a href="#" class="btn-cta" style="margin-top: 1.5rem; text-align:center;">Schedule Viewing</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats-strip">
+        <div class="stat">
+            <span class="number">2,200+</span>
+            <span class="label">Sold</span>
+        </div>
+        <div class="stat">
+            <span class="number">700</span>
+            <span class="label">Happy Clients</span>
+        </div>
+        <div class="stat">
+            <span class="number">20</span>
+            <span class="label">Years</span>
+        </div>
+            <div class="stat">
+            <span class="number">50</span>
+            <span class="label">Expert Agents</span>
+        </div>
+    </div>
+
+    <section class="section" id="agents">
+        <div class="section-title">top Agents</div>
+        <div class="agents-grid">
+            <div class="agent-card">
+                <img src="images/agent1.jpg" alt="Agent">
+                <h4 st>John Carter</h4>
+                <span style="color: rgb(213, 213, 213);">Senior Broker</span>
+                <span style="color: rgb(213, 213, 213);">10+ years of experience in luxury properties.</span>
+            </div>
+            <div class="agent-card">
+                <img src="images/agent2.jpg" alt="Agent">
+                <h4>Emily Stone</h4>
+                <span style="color: rgb(213, 213, 213);">Luxury Specialist</span>
+                <span style="color: rgb(213, 213, 213);">Expert in family homes and apartments.</span>
+            </div>
+            <div class="agent-card">
+                <img src="images/agent3.jpg" alt="Agent">
+                <h4>Michael Lee</h4>
+                <span style="color: rgb(213, 213, 213);">Investment Expert</span>
+                <span style="color: rgb(213, 213, 213);">Specialist in commercial and investment properties.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="why">
+        <div class="section-title">Why SweetHome</div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">&#9733;</div>
+                <h5>Premium Listings</h5>
+                <p style="color: #aaa;">Access to exclusive off-market properties.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128337;</div>
+                <h5>24/7 Concierge</h5>
+                <p style="color: #aaa;">Dedicated support for your real estate journey.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128200;</div>
+                <h5>Market Analysis</h5>
+                <p style="color: #aaa;">Data-driven insights to maximize investment.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128176;</div>
+                <h5>Best Value</h5>
+                <p style="color: #aaa;">Negotiating the best deals for our clients.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="blog">
+        <div class="newsletter">
+            <h3>Join The Exclusive Club</h3>
+            <p style="color: #ccc;">Get market updates and exclusive listings.</p>
+            <form>
+                <input type="email" placeholder="Your email address" required id="email" >
+                <button type="submit" style="background:var(--primary); border:none; padding: 0.8rem 2rem; font-weight:700; cursor:pointer;">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+    <section class="contact-form-section" id="contact">
+        <h3 style="color:var(--primary); text-align:center; margin-bottom:1.5rem; font-size:1.8rem;">Contact Us</h3>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required id="message"></textarea>
+            <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>DreamHome</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#agents">Agents</a></li>
+                    <li><a href="#why">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li>123 Main St, Miami, FL</li>
+                    <li>questions@sweethome.in</li>
+                    <li>+1 234 567 890</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Social</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 SweetHome Real Estate. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
